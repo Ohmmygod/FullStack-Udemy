@@ -3,6 +3,8 @@
 This is a log file to enter a timestamp when I study the lesson.
 I need to note which lessons I study along with the date and time.
 
+### Please make a note/summary after each lesson or day here.
+`NOTE.md`
 
 ## Wed, 28 October 2026
 Note: I reviewed these lessons that I had learnt last year. This help me recall what I've been left with and keep practice and continue with the lesson which I'm struggling with. 
